@@ -1,0 +1,2 @@
+Reemplazar este archivo con icon.ico (256x256 píxeles) para el instalador.
+Si no hay icono, electron-builder usará el icono por defecto de Electron.
