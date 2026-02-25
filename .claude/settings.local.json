@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tail:*)",
+      "Bash(cd \"/mnt/c/jose chirinos/code/ticket Felman\" && npm run build 2>&1)",
+      "Bash(rm:*)",
+      "Bash(cd:*)",
+      "Bash(cd ~/ticket-felman-build && npm run build 2>&1)",
+      "Bash(powershell.exe:*)",
+      "Bash(cd \"/mnt/c/jose chirinos/code/ticket Felman\" && git push -u origin main 2>&1)"
+    ]
+  }
+}
